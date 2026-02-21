@@ -4,6 +4,9 @@ import Navbar from "../components/Navbar";
 export const metadata = {
   title: "Athira Portfolio",
   description: "MERN Stack Developer Portfolio",
+  icons: {
+    icon: '/favicon.ico',
+  },
 };
 
 export default function RootLayout({ children }) {
