@@ -31,6 +31,7 @@ const projects = [
     description: "An e-commerce platform for handcrafted ceramic products, featuring product browsing, cart management, and order processing. Built with a structured MVC architecture for maintainability and scalability.",
     tech: ["Ejs", "Express", "MongoDB","MVC"],
     github: "https://github.com/athiravjacob/MuseStudio",
+    live:"https://muse.athira-projects.in/",
     images:[
       "/images/muse1.png",
       "/images/muse2.png",
