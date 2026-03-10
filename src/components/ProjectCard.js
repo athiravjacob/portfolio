@@ -11,7 +11,7 @@ export default function ProjectCard({ project }) {
     <div
       className={`
         group relative rounded-2xl overflow-hidden
-        bg-gradient-to-br from-slate-900/90 to-slate-950/90
+        bg-linear-to-br from-slate-900/90 to-slate-950/90
         backdrop-blur-sm border border-slate-800/60
         shadow-xl shadow-black/40
         transition-all duration-500
