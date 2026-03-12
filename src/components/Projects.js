@@ -6,7 +6,7 @@ const projects = [
     title: "Neighborly",
     description: "A location-based service marketplace that connects users with local helpers for everyday tasks. It features booking workflows, provider-controlled availability and pricing, secure deposit payments, and an admin-driven dispute resolution system.",
     tech: ["React", "Node.js", "MongoDB","Redux","React Query","Stripe","Socket.io"],
-    github: "https://github.com/athiravjacob/neighborly-v2",
+    github: "https://github.com/athiravjacob/neighborly_backend",
     images:[
       "/images/neighborly1.png",
       "/images/neighborly2.png",
